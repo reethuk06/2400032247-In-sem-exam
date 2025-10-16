@@ -1,0 +1,127 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Light theme variables */
+  --bg-color: #ffffff;
+  --text-color: #213547;
+  --button-bg: #f9f9f9;
+  --button-border: #e0e0e0;
+  --button-hover: #e8e8e8;
+  --link-color: #646cff;
+  --link-hover: #747bff;
+  --card-bg: #ffffff;
+  --border-color: #e0e0e0;
+}
+
+/* Dark theme variables */
+[data-theme="dark"] {
+  --bg-color: #1a1a1a;
+  --text-color: rgba(255, 255, 255, 0.87);
+  --button-bg: #2a2a2a;
+  --button-border: #404040;
+  --button-hover: #3a3a3a;
+  --link-color: #646cff;
+  --link-hover: #535bf2;
+  --card-bg: #2a2a2a;
+  --border-color: #404040;
+}
+
+/* Apply theme variables */
+:root {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+}
+
+a {
+  font-weight: 500;
+  color: var(--link-color);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--link-hover);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--button-border);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+button:hover {
+  border-color: var(--link-color);
+  background-color: var(--button-hover);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Theme toggle specific styles */
+.theme-toggle-container {
+  margin: 1rem 0;
+}
+
+.theme-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.theme-toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.theme-toggle-btn.light {
+  background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+  border-color: #d0d0d0;
+}
+
+.theme-toggle-btn.dark {
+  background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+  border-color: #404040;
+}
+
+.theme-icon {
+  font-size: 1.2em;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle-btn:hover .theme-icon {
+  transform: scale(1.1);
+}
+
+.theme-text {
+  font-size: 0.9em;
+}
